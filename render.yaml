@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: bitencourt-whatsapp-webhook
+    env: python
+    plan: free
+    buildCommand: "echo ok"
+    startCommand: "python3 webhook.py"
+    envVars:
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: READ_TOKEN
+        sync: false
